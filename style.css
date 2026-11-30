@@ -255,6 +255,7 @@
     grid-template-columns: repeat(12, 1fr);
     grid-template-rows: repeat(6, 70px);
     gap: 10px;
+    margin-bottom: 500px;
 }
 
 .divvv{
@@ -309,4 +310,64 @@
     justify-content: center;
     align-items: center;
     grid-column: span 1;
+}
+
+
+
+
+
+
+
+
+.s5{
+    width: 1100px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(12, 35px);
+    grid-auto-flow: column;
+    gap: 10px;
+}
+
+.divvv{
+    font-family: serif;
+    font-size: 14px;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.divvv1{
+    background-color: #FFD700;
+    padding-top: 8px;
+    grid-row: span 12;
+}
+
+.divvv2{
+    background-color: #FFD700;
+    padding-top: 8px;
+    grid-row: span 6;
+}
+
+.divvv3{
+    background-color: #FFD700;
+    padding-top: 8px;
+    grid-row: span 4;
+}
+
+.divvv4{
+    background-color: #FFD700;
+    padding-top: 8px;
+    grid-row: span 3;
+}
+
+.divvv5{
+    background-color: #FFD700;
+    padding-top: 8px;
+    grid-row: span 2;
+}
+
+.divvv6{
+    background-color: #FFD700;
+    padding-top: 8px;
+    grid-row: span 1;
 }
