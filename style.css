@@ -241,3 +241,72 @@
     grid-column: 1 / 4;
     grid-row: 4 / 5;
 }
+
+
+
+
+
+
+
+.s4{
+    width: 1100px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(6, 70px);
+    gap: 10px;
+}
+
+.divvv{
+    font-family: serif;
+    font-size: 40px;
+    color: #FFFFFF;
+}
+
+.divv1{
+    background-color: #FFD700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-column: span 12;
+}
+
+.divv2{
+    background-color: #FFD700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-column: span 6;
+}
+
+.divv3{
+    background-color: #FFD700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-column: span 4;
+}
+
+.divv4{
+    background-color: #FFD700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-column: span 3;
+}
+
+.divv5{
+    background-color: #FFD700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-column: span 2;
+}
+
+.divv6{
+    background-color: #FFD700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-column: span 1;
+}
