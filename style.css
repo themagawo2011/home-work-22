@@ -474,7 +474,10 @@
 
 
 
-
+.h1{
+    font-size: 40px;
+    text-align: center;
+}
 
 h3{
     font-size: 30px;
@@ -484,7 +487,7 @@ h3{
 }
 
 .p1ss1{
-    width: 350px;
+    width: 270px;
     font-size: 16px;
     font-weight: 400;
     color: #8F95A5;
@@ -511,6 +514,13 @@ h3{
     background-color: #EAEAEA;
 }
 
+.art1 img{
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
 .dv1{
     display: flex;
     flex-direction: column;
@@ -519,19 +529,34 @@ h3{
 
 .artt{
     display: flex;
+    align-items: center;
     gap: 20px;
     border-radius: 10px;
+    padding: 20px;
     background-color: #EAEAEA;
 }
 
+.artt img{
+    width: 300px;
+    height: 220px;
+    object-fit: contain;
+}
 
 .ss1{
+    width: 1200px;
+    margin: 40px auto;
     display: grid;
-    grid-template-columns: repeat(3, 390px);
-    grid-template-rows: repeat(1, 1fr);
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto auto;
     gap: 20px;
 }
 
-.aart{
-    grid-row: 2;
+.aart1{
+    grid-column: 1 / 2;
+    grid-row: 1 / 3;
+}
+
+.artt{
+    grid-column: 2 / 4;
+    grid-row: 2 / 3;
 }
